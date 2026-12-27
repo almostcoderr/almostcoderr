@@ -4,7 +4,7 @@
   <img src="./assets/lofi-banner.png" alt="Original lo-fi anime illustration: a student coding beside a window overlooking mountains at dusk" width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm Ankush Ikke 🌙</h1>
+<h1 align="center">Hey, I'm Ankush Ikke </h1>
 
 <p align="center">
   <img src="./assets/lofi-signal.svg" width="700" alt="Competitive programmer · Open-source contributor · Building software" />
