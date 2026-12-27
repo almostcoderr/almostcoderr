@@ -11,13 +11,13 @@
 
 <rect x="20" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
 <text x="35" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">PUBLIC REPOS</text>
-<text x="35" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
+<text x="35" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">19</text>
 <rect x="314" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
 <text x="329" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">ORIGINAL PROJECT REPOS</text>
-<text x="329" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
+<text x="329" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">5</text>
 <rect x="608" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
 <text x="623" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">PROJECT STARS</text>
-<text x="623" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
-<text x="23" y="178" font-family="system-ui,Arial,sans-serif" font-size="14" fill="#B8CCF5">Waiting for the first workflow run</text>
-<text x="23" y="204" font-family="system-ui,Arial,sans-serif" font-size="12" fill="#939DBD">Run Refresh cosmic profile to activate</text>
+<text x="623" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">0</text>
+<text x="23" y="178" font-family="system-ui,Arial,sans-serif" font-size="14" fill="#B8CCF5">Primary languages: Java (2)</text>
+<text x="23" y="204" font-family="system-ui,Arial,sans-serif" font-size="12" fill="#939DBD">Updated 2026-12-27 UTC  •  Original projects exclude forks and the profile repo</text>
 </svg>
