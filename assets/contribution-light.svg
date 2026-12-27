@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="106" viewBox="0 0 920 106" role="img">
+<title>Contribution animation pending first workflow run</title>
+<rect x=".5" y=".5" width="919" height="105" rx="16" fill="#F3F1FE" stroke="#A59AD4"/>
+<g fill="none" stroke="#A59AD4" transform="translate(63 53)">
+<circle r="31"/><ellipse rx="42" ry="13" transform="rotate(-25)"/><circle r="3" cx="26" cy="-19" fill="#423480"/>
+</g>
+<text x="124" y="47" fill="#423480" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700">Contribution orbit initializing</text>
+<text x="124" y="71" fill="#423480" font-family="system-ui,Arial,sans-serif" font-size="13">Run Refresh cosmic profile once to generate your real contribution animation.</text>
+</svg>

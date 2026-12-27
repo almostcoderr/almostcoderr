@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="226" viewBox="0 0 920 226" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub telemetry</title><desc id="desc">Repository counts and stars from public GitHub API data.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1326"/><stop offset="1" stop-color="#1A1337"/></linearGradient>
+  <linearGradient id="num"><stop stop-color="#B8D9FF"/><stop offset="1" stop-color="#CAB6FF"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="919" height="225" rx="18" fill="url(#bg)" stroke="#51438A"/>
+<circle cx="32" cy="31" r="4" fill="#97BFFF"/>
+<text x="48" y="35" font-family="monospace" font-size="12" letter-spacing="2" fill="#A9C4F5">PUBLIC GITHUB TELEMETRY</text>
+<path d="M781 21h100M833 11v20M859 16v10" stroke="#60529B" stroke-width="1"/>
+
+<rect x="20" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
+<text x="35" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">PUBLIC REPOS</text>
+<text x="35" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
+<rect x="314" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
+<text x="329" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">ORIGINAL PROJECT REPOS</text>
+<text x="329" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
+<rect x="608" y="53" width="286" height="101" rx="12" fill="#161B35" stroke="#3D3766"/>
+<text x="623" y="77" font-family="monospace" font-size="12" letter-spacing=".65" fill="#C4C8E8">PROJECT STARS</text>
+<text x="623" y="133" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="750" fill="url(#num)">—</text>
+<text x="23" y="178" font-family="system-ui,Arial,sans-serif" font-size="14" fill="#B8CCF5">Waiting for the first workflow run</text>
+<text x="23" y="204" font-family="system-ui,Arial,sans-serif" font-size="12" fill="#939DBD">Run Refresh cosmic profile to activate</text>
+</svg>
