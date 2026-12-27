@@ -1,0 +1,54 @@
+name: Refresh cosmic profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily at 06:17 UTC (11:47 IST)
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-cosmic-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Render public repository telemetry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: almostcoderr
+        run: python3 scripts/refresh_telemetry.py
+
+      - name: Generate the contribution orbit
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: almostcoderr
+          outputs: |
+            assets/contribution-dark.svg?palette=github-dark&color_snake=#AFC9FF&color_dots=#171D32,#383160,#6452A3,#947BE0,#C9BBFF
+            assets/contribution-light.svg?palette=github-light&color_snake=#3E50A8&color_dots=#E9EAF6,#D6C8F7,#B19AEF,#8667CF,#5440A8
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish updated assets without changing the README
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg assets/contribution-dark.svg assets/contribution-light.svg
+          if git diff --cached --quiet; then
+            echo "Graphics are already up to date."
+            exit 0
+          fi
+          git commit -m "Update cosmic contribution graphics"
+          git push origin "HEAD:$DEFAULT_BRANCH"
